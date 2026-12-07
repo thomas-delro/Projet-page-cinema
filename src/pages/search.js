@@ -17,6 +17,13 @@ async function afficherResultats() {
         const carte = creerCarteFilm(film);
         resultats.appendChild(carte);
     }
+    message.textContent = data.totalResults + ' films trouvés';
+
+    if (resultats.children.length < Number(data.totalResults)) {
+        bouton.hidden = false;
+    } else {
+        bouton.hidden = true;
+    }
 }
 
 function nouvelleRecherche() {
@@ -29,15 +36,23 @@ function nouvelleRecherche() {
     }
     page = 1;
     resultats.innerHTML = '';
+    bouton.hidden = true;
+    message.textContent = 'Recherche en cours…';
     afficherResultats();
 }
 formulaire.addEventListener('submit', (event) => {
-    nouvelleRecherche();
     event.preventDefault();
+    clearTimeout(minuteur);
     nouvelleRecherche();
 });
 
 input.addEventListener('input', () => {
     clearTimeout(minuteur);
+    
     minuteur = setTimeout(nouvelleRecherche, 400);
+});
+
+bouton.addEventListener('click', () => {
+    page = page + 1;
+    afficherResultats();
 });
