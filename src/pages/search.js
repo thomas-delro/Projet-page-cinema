@@ -7,10 +7,9 @@ const message = document.getElementById('message');
 const resultats = document.getElementById('resultats');
 const bouton = document.getElementById('plus');
 
-
-
 let recherche = '';  
 let page = 1;        
+let minuteur;
 
 async function afficherResultats() {
     const data = await searchMovies(recherche, page);
@@ -33,6 +32,12 @@ function nouvelleRecherche() {
     afficherResultats();
 }
 formulaire.addEventListener('submit', (event) => {
+    nouvelleRecherche();
     event.preventDefault();
     nouvelleRecherche();
+});
+
+input.addEventListener('input', () => {
+    clearTimeout(minuteur);
+    minuteur = setTimeout(nouvelleRecherche, 400);
 });
