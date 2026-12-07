@@ -10,36 +10,46 @@ body {
     background-size: cover;
     color: white;
 }
-
+main {
+    padding-left: 20px;
+    padding-right: 20px;
+}
 .bandeau {
 
     background-color: rgb(15, 5, 5);
-    width: 100%;
-    height: 70px;
-    position: fixed;
+    position: sticky;
     border-bottom: solid rgba(47, 43, 43, 0.52) 1px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     box-sizing: border-box;
-    gap: 60px;
+    gap: 20px;
     font-size: 25px;
     top: 0;
-    padding-right: 130px;
-    padding-left: 300px;
+    padding-right: 20px;
+    padding-left: 20px;
+    min-height: 70px;
 }
 .navbar {
     display: flex;
     gap: 30px;
     font-size: smaller;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
+.bandeau a {
+    text-decoration: none;
+    color: white;
+}
+footer {
+    padding-top: 60px;
+    text-align: center;
+}
+@media (min-width: 768px) {
+    .bandeau, main {
+        padding-right: 130px;
+        padding-left: 300px;
+    }
 
-.recherche-accueil {
-    padding-top: 70px;
-    padding-left: 300px;
-    margin-top: 100px;
-    display: flex;
-    font-size: 1.0625rem;
-    font-family: bebas neue;
-    text-transform: uppercase;
 }
