@@ -12,6 +12,7 @@ let page = 1;
 let minuteur;
 
 async function afficherResultats() {
+    try {
     const data = await searchMovies(recherche, page);
     for (const film of data.Search) {
         const carte = creerCarteFilm(film);
@@ -22,6 +23,16 @@ async function afficherResultats() {
     if (resultats.children.length < Number(data.totalResults)) {
         bouton.hidden = false;
     } else {
+        bouton.hidden = true;
+    }
+    }catch (erreur) {
+        if (erreur.message === 'Movie not found!') {
+            message.textContent = 'Aucun film trouvé pour "' + recherche + '".';
+        } else if (erreur.message === 'Too many results.') {
+            message.textContent = 'Trop de résultats pour "' + recherche + '". Veuillez préciser votre recherche.';
+        } else {
+            message.textContent = 'Une erreur est survenue lors de la recherche. Veuillez réessayer plus tard.';
+        }
         bouton.hidden = true;
     }
 }
