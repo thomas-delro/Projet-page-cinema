@@ -41,4 +41,5 @@ body {
     display: flex;
     font-size: 1.0625rem;
     font-family: bebas neue;
+    text-transform: uppercase;
 }
