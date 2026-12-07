@@ -26,6 +26,14 @@
     </header>
     <main>
         <h1>Rechercher un film</h1>
+        <form id="formulaire" role="search">
+            <label for="search">Titre du film</label>
+            <input type="search" id="search" name="search" required autocomplete="off" placeholder="Rechercher">
+            <button type="submit" >Rechercher</button>
+        </form>
+        <p id="message" aria-live="polite"></p>
+        <ul id="resultats"></ul>
+        <button type="button" id="plus" hidden>Charger plus de résultats</button>
     </main>
     <footer>
         <p>&copy; 2026 Bobine. Tous droits réservés.</p>
