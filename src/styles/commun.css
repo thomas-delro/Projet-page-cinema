@@ -10,6 +10,9 @@ body {
     background-size: cover;
     color: white;
 }
+[hidden] {
+    display: none !important;
+}
 main {
     padding-left: 20px;
     padding-right: 20px;
@@ -87,6 +90,27 @@ footer {
     margin-top: auto;
     color: white;
     font-weight: 700;
+}
+.bouton {
+    font: inherit;
+    font-weight: 700;
+    color: white;
+    background-color: rgb(140, 20, 20);
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+.bouton:hover {
+    background-color: rgb(170, 30, 30);
+}
+.bouton:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+.charger-plus {
+    display: block;
+    margin: 30px auto 0;
 }
 @media (min-width: 768px) {
     .bandeau, main {
