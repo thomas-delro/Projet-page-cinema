@@ -7,6 +7,7 @@ function creerAfficheAbsente() {
 
 export function creerCarteFilm(film) {
     const carte = document.createElement('li');
+    carte.className = 'carte-film';
 
     if (film.Poster === 'N/A') {
         carte.appendChild(creerAfficheAbsente());

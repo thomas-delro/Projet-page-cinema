@@ -46,6 +46,48 @@ footer {
     padding-top: 60px;
     text-align: center;
 }
+.grid-film {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 20px;
+}
+.carte-film {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 12px;
+    background-color: rgb(15, 5, 5);
+    border: 1px solid rgba(47, 43, 43, 0.52);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.carte-film img,
+.affiche-absente {
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+}
+.affiche-absente {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(30, 25, 25);
+    color: rgb(200, 200, 200);
+}
+.carte-film h3,
+.carte-film p,
+.carte-film a {
+    margin: 0;
+    padding: 0 12px;
+}
+.carte-film a {
+    margin-top: auto;
+    color: white;
+    font-weight: 700;
+}
 @media (min-width: 768px) {
     .bandeau, main {
         padding-right: 130px;
