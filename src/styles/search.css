@@ -1,0 +1,42 @@
+h1 {
+    padding-top: 40px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+.formulaire-recherche {
+    display: grid;
+    gap: 10px;
+    max-width: 600px;
+}
+.formulaire-recherche label {
+    font-weight: 700;
+}
+
+.formulaire-recherche input {
+    font: inherit;
+    color: white;
+    background-color: rgb(20, 10, 10);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    padding: 12px 14px;
+}
+
+.formulaire-recherche input::placeholder {
+    color: rgb(170, 170, 170);
+}
+.message-recherche {
+    min-height: 1.5em;
+    margin: 20px 0;
+    color: rgb(210, 210, 210);
+}
+
+@media (min-width: 768px) {
+    .formulaire-recherche {
+        grid-template-columns: 1fr auto;
+    }
+    .formulaire-recherche label {
+        grid-column: 1 / -1;
+    }
+}
