@@ -1,0 +1,59 @@
+main {
+    padding-top: 40px;
+}
+
+.fiche-film {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.fiche-affiche {
+    width: 100%;
+    max-width: 300px;
+    align-self: center;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.fiche-film h1 {
+    margin: 0 0 16px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.fiche-infos p {
+    margin: 0 0 24px;
+    line-height: 1.6;
+    color: rgb(220, 220, 220);
+}
+
+.fiche-details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px 20px;
+    margin: 0;
+}
+
+.fiche-details dt {
+    font-weight: 700;
+}
+
+.fiche-details dd {
+    margin: 0;
+}
+
+@media (min-width: 1024px) {
+    .fiche-film {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .fiche-affiche {
+        width: 300px;
+        flex-shrink: 0;
+        align-self: flex-start;
+    }
+}
