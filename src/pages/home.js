@@ -1,6 +1,7 @@
 import { getMovieById } from '../api/omdb.js';
 import { tendances } from '../data/tendances.js';
 import { creerCarteFilm } from '../components/cartefilm.js';
+import { activerEffetBoutons } from '../components/effetbouton.js';
 
 const liste = document.getElementById('film-tendance');
 const bouton = document.getElementById('plus');
@@ -24,3 +25,4 @@ async function afficherFilmsSuivants() {
     afficherFilmsSuivants();
     bouton.addEventListener('click', afficherFilmsSuivants);
 
+activerEffetBoutons();

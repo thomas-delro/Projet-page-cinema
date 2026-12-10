@@ -1,5 +1,6 @@
 import { searchMovies } from '../api/omdb.js';
 import { creerCarteFilm } from '../components/cartefilm.js';
+import { activerEffetBoutons } from '../components/effetbouton.js';
 
 const formulaire = document.getElementById('formulaire');
 const input = document.getElementById('search');
@@ -81,3 +82,4 @@ bouton.addEventListener('click', () => {
     page = page + 1;
     afficherResultats();
 });
+activerEffetBoutons();

@@ -100,9 +100,32 @@ footer {
     border-radius: 6px;
     padding: 12px 20px;
     cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
 }
 .bouton:hover {
     background-color: rgb(170, 30, 30);
+    
+.bouton::before {
+    content: '';
+    position: absolute;
+    left: var(--x, 50%);
+    top: var(--y, 50%);
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle, rgb(255, 120, 120) 10%, transparent 70%);
+    border-radius: 50%;
+    opacity: 0.5;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.4s ease;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.bouton:hover:not(:disabled)::before {
+    transform: translate(-50%, -50%) scale(1.2);
+}
 }
 .bouton:disabled {
     opacity: 0.6;
