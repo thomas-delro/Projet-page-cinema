@@ -106,7 +106,8 @@ footer {
 }
 .bouton:hover {
     background-color: rgb(170, 30, 30);
-    
+}
+
 .bouton::before {
     content: '';
     position: absolute;
@@ -126,7 +127,7 @@ footer {
 .bouton:hover:not(:disabled)::before {
     transform: translate(-50%, -50%) scale(1.2);
 }
-}
+
 .bouton:disabled {
     opacity: 0.6;
     cursor: wait;
