@@ -140,5 +140,7 @@ footer {
         padding-right: 130px;
         padding-left: 300px;
     }
-
+    .charger-plus {
+        margin-top: 60px;
+    }
 }
